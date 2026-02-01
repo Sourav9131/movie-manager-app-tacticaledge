@@ -59,5 +59,5 @@ A full-featured NestJS backend application for managing a movie database with au
 
 ### 1 Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Sourav9131/movie-manager-app-tacticaledge.git
 cd movie-database-backend
