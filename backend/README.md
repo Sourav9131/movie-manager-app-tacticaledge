@@ -7,13 +7,13 @@ A full-featured NestJS backend application for managing a movie database with au
 ##  Live Applications
 
 - **Frontend (Static React App on AWS S3)**  
-  👉 http://movie-checks.s3-website.ap-south-1.amazonaws.com/
+  👉 https://tacticaledgeai-fullstack-assignment.vercel.app/
 
 - **Backend (NestJS API on AWS Elastic Beanstalk)**  
-  👉 http://movie-app.ap-south-1.elasticbeanstalk.com/
+  👉 https://tacticaledgeai-fullstack-assignment-production.up.railway.app/api/v1
 
 - **Swagger API Docs**  
-  👉 http://movie-app.ap-south-1.elasticbeanstalk.com/docs
+  👉 https://tacticaledgeai-fullstack-assignment-production.up.railway.app/api/v1/docs
 
 ---
 
