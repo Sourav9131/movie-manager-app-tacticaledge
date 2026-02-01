@@ -34,4 +34,4 @@ Create a `.env` file at the root of the project with the following:
 REACT_APP_LOCAL_API=http://localhost:8000
 
 # Remote backend URL (production)
-REACT_APP_REMOTE_API=https://movie-app.ap-south-1.elasticbeanstalk.com
+REACT_APP_REMOTE_API=https://tacticaledgeai-fullstack-assignment-production.up.railway.app/api/v1
