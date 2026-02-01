@@ -22,7 +22,6 @@ It correctly bundles React in production mode and optimizes the build for the be
 The build is ready to be deployed.
 
 ---
-
 ## Environment Variables
 
 This project uses **environment variables** to configure API URLs for both local development and production.
